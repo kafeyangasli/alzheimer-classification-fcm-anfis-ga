@@ -27,7 +27,7 @@ python -m venv .venv
 
 Di macOS atau Linux, gunakan `.venv/bin/python` untuk dua perintah terakhir. Pilih **Contoh GSE63060** pada aplikasi. Model terlatih dan CSV contoh berada di `outputs/streamlit/`.
 
-Lihat [dokumentasi dan tangkapan layar](docs/streamlit/README.md) untuk format unggahan, visualisasi klaster FCM, fungsi Gaussian, rincian aturan Sugeno, dan ekspor CSV.
+Lihat [dokumentasi dan tangkapan layar](docs/screenshots).
 
 ## Reproduksi eksperimen
 
