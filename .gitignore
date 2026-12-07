@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+*.zip
+/dataset/*.gz
+/dataset/*.info
+/dataset/split/
+/outputs/alzheimer-gse63060-course-report/
