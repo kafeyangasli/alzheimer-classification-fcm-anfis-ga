@@ -27,7 +27,7 @@ python -m venv .venv
 
 Di macOS atau Linux, gunakan `.venv/bin/python` untuk dua perintah terakhir. Pilih **Contoh GSE63060** pada aplikasi. Model terlatih dan CSV contoh berada di `outputs/streamlit/`.
 
-Lihat [dokumentasi dan tangkapan layar](docs/streamlit/README.md) untuk format unggahan, visualisasi klaster FCM, fungsi Gaussian, rincian aturan Sugeno, dan ekspor CSV.
+Lihat [dokumentasi dan tangkapan layar](docs/README.md).
 
 ## Reproduksi eksperimen
 
@@ -43,6 +43,6 @@ Pada validasi silang pengembangan, rerata akurasi seimbang adalah 77,14% untuk p
 | Saat berubah | Perbarui |
 | --- | --- |
 | Alur pelatihan, seleksi probe, atau parameter | `notebook.ipynb`, `prepare_streamlit_data.py`, lalu bangun ulang `outputs/streamlit/` |
-| Skema masukan, keluaran, atau antarmuka | `streamlit_app.py`, `anfis_inference.py`, atau `anfis_plots.py` sesuai perubahan, lalu perbarui dokumentasi di `docs/streamlit/` |
+| Skema masukan, keluaran, atau antarmuka | `streamlit_app.py`, `anfis_inference.py`, atau `anfis_plots.py` sesuai perubahan, lalu perbarui dokumentasi di `docs/README.md` |
 | Dependensi | `requirements.txt` untuk demo dan `requirements-notebook.txt` untuk eksperimen |
 | Sumber atau versi data | `dataset/README.md` dan pemetaan metadata jika berubah |
